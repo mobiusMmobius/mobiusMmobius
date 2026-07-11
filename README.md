@@ -19,6 +19,12 @@ $\small\color{#e8dc80}{\textsf{hellooo!}}$
 
 $\small\color{#e8dc80}{\textsf{my name is will, mobius, pryce, or the doctor!}}$
 
+$\small\color{#e8dc80}{\textsf{will is preferred at all times when talking to me.}}$
+
+$\small\color{#e8dc80}{\textsf{I still respond to kin names even when not presenting as them at the time,}}$
+
+$\small\color{#e8dc80}{\textsf{but I do NOT preferred being called them when not presenting as that kin.}}$
+
 $\small\color{#e8dc80}{\textsf{My pronouns consistantly stay masculine, any feminine terms will be called out, and I will state that I am uncomfortable.}}$
 
 $\small\color{#9dedc5}{\textsf{My birthday is January 26th, any birthday wishes are appreciated even if I dont celebrate it! :p}}$
