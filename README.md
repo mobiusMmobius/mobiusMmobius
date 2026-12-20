@@ -32,6 +32,8 @@ $\small\color{#e8dc80}{\textsf{c+h is welcome}}$
 
 $\small\color{#e8dc80}{\textsf{fictkin and whatevs go look @ strwpg and pronouns.cc}}$
 
+$\small\color{#e8dc80}{\textsf{doubles heavily dni very uncomfortable with them sorryz}}$
+
 $\small\color{#e8dc80}{\textsf{will update in the future maybe}}$
 
 
