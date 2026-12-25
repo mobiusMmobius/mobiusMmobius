@@ -1,10 +1,11 @@
 ## about.
 
-<p align="center">
+<div align="center">
+
 
 <img width="140" src="https://komarev.com/ghpvc/?username=mobiusMmobius&color=f5ea53" alt="wins"> 
 
-<h1 align="center">
+
 
 
 ![tumblr_e6b5004a4c3bacf797711e9299e26104_abe18ec1_400](https://github.com/user-attachments/assets/36a39061-a9ec-48e0-aa61-836d0a29576b)
@@ -40,3 +41,12 @@ $\small\color{#e8dc80}{\textsf{will update in the future maybe}}$
 
 [Guns.lol](https://guns.lol/fourthdoctor/)          ﮩ٨ـﮩﮩ٨ـ♡ﮩ٨ـﮩﮩ٨ـﮩ٨ـ           [strawpage](https://fourthdoctor.straw.page/) 
 
+
+
+
+
+
+
+
+
+</div>
