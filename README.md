@@ -29,7 +29,7 @@ $\small\color{#e8dc80}{\textsf{hellooo}}$
 
 $\small\color{#e8dc80}{\textsf{my name is will, tom, the doctor or mobius}}$
 
-$\small\color{#e8dc80}{\textsf{c+h is welcome}}$
+$\small\color{#e8dc80}{\textsf{c+h is very welcome, when not i move away}}$
 
 $\small\color{#e8dc80}{\textsf{fictkin and whatevs go look @ strwpg and pronouns.cc}}$
 
