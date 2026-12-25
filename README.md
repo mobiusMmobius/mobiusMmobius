@@ -39,7 +39,7 @@ $\small\color{#e8dc80}{\textsf{will update in the future maybe}}$
 
 
 
-[Guns.lol](https://guns.lol/fourthdoctor/)          ﮩ٨ـﮩﮩ٨ـ♡ﮩ٨ـﮩﮩ٨ـﮩ٨ـ           [strawpage](https://fourthdoctor.straw.page/) 
+[Guns.lol](https://guns.lol/fourthdoctor/)          ᶻ 𝗓 𐰁 .ᐟ          [strawpage](https://fourthdoctor.straw.page/) 
 
 
 
