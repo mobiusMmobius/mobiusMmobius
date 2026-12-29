@@ -42,7 +42,8 @@ $\small\color{#e8dc80}{\textsf{c+h is very welcome, feel free 2 do so}}$
 
 
 
-<img width="935" height="107" alt="tumblr_289ed51b2e82e0c1310560694b5f1582_a0524f53_1280" src="https://github.com/user-attachments/assets/8f9e79fb-8cc2-4c7c-b44a-1321bfe9f693" />
+<img width="935" height="107" alt="tumblr_c2551c6cc218c9f2d0d68b267eef42be_b7e8d794_1280" src="https://github.com/user-attachments/assets/aac9d0ae-428b-4506-83e4-edf7de57074a" />
+
 
 
 
