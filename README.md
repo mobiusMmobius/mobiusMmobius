@@ -88,6 +88,16 @@ $\small\color{#e8dc80}{\textsf{because of that, I encourage doubles of any of hi
 
 
 
+
+<img width="600" height="247" alt="tumblr_1464f5f65f91961e578d271de44eb9c9_eea046a2_400" src="https://github.com/user-attachments/assets/3f5d65e8-9db8-4d9c-a2fb-b83d212cc91a" />
+
+
+
+
+
+
+
+
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31u3th3k6b5pygkyggj6fxrwo344&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false)](https://github.com/kittinan/spotify-github-profile)
 
 
