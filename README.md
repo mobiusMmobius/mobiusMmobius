@@ -3,7 +3,20 @@
 <div align="center">
 
 
-<img width="140" src="https://komarev.com/ghpvc/?username=mobiusMmobius&color=f5ea53" alt="wins"> 
+
+
+
+
+
+
+<img width="140" src="https://komarev.com/ghpvc/?username=mobiusMmobius&color=f5ea53" alt="notices"> 
+
+
+
+
+
+
+<img width="1280" height="102" alt="tumblr_0356a5f5cfcf9af6f1ac3977ce86e7cf_f28dada4_1280" src="https://github.com/user-attachments/assets/96767f8f-a539-4626-8113-ef34e6690a25" />
 
 
 
@@ -14,10 +27,6 @@
 
 
 
-
-$\Large\color{#635148}{\textsf{"You could be whoever, whatever you want to be, even someone good!-"}}$
-
-$\Large\color{#635148}{\textsf{"-..I mean, just in case anyone ever told you different."}}$
 
 
 
