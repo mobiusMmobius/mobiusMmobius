@@ -88,7 +88,10 @@ $\small\color{#e8dc80}{\textsf{because of that, I encourage doubles of any of hi
 
 
 
-<img width="400" height="47" alt="tumblr_1464f5f65f91961e578d271de44eb9c9_eea046a2_400" src="https://github.com/user-attachments/assets/c4fab248-f7f5-4e19-8f86-46a05a627d2d" />
+
+
+<img width="250" height="17" alt="tumblr_d15f29182b0f07b83f2e596fd7039371_a6ad4a1c_250" src="https://github.com/user-attachments/assets/620c51d0-57ca-4f43-accb-bf58d74536f2" />
+
 
 
 
