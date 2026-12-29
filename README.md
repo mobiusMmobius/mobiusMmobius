@@ -92,6 +92,10 @@ $\small\color{#e8dc80}{\textsf{because of that, I encourage doubles of any of hi
 
 
 
+<img width="400" height="233" alt="tumblr_d499fe645696914dda1ed5158794efc9_e37ea972_400" src="https://github.com/user-attachments/assets/1a4d21fe-cba7-49b6-9cf1-61c150a3f440" />
+
+
+
 
 
 
