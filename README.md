@@ -21,10 +21,8 @@
 
 
 
-![tumblr_e6b5004a4c3bacf797711e9299e26104_abe18ec1_400](https://github.com/user-attachments/assets/36a39061-a9ec-48e0-aa61-836d0a29576b)
 
-
-
+<img width="400" height="222" alt="tumblr_badfdb6776e59be2658df72159848c1f_ebead2fe_400" src="https://github.com/user-attachments/assets/6ad7003e-0f62-4c85-904a-6f2e570d7491" />
 
 
 
