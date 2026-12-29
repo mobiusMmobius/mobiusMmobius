@@ -60,7 +60,8 @@ $\small\color{#e8dc80}{\textsf{there are very few kins if any at all that i enjo
 
 
 
-<img width="400" height="67" alt="tumblr_dd6d2a5f99486c8483ff912607387654_c9895083_400" src="https://github.com/user-attachments/assets/be79f618-9ab3-4644-be6f-345acad137d3" />
+<img width="400" height="32" alt="tumblr_fb11adaefc1991f7b4cd27b16d5655d2_51941532_400" src="https://github.com/user-attachments/assets/cee5648a-5321-4971-85bd-eea97d87d0b5" />
+
 
 
 
