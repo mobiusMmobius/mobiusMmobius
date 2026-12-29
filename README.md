@@ -47,7 +47,7 @@ $\small\color{#e8dc80}{\textsf{c+h is very welcome, feel free 2 do so}}$
 
 
 
-
+<img width="400" height="178" alt="tumblr_6ab90f93029c0acbed0cfc731513b51b_6ff605fb_400" src="https://github.com/user-attachments/assets/dbbc499b-5098-4e0b-a2e1-6a090f78532f" />
 
 
 
@@ -68,8 +68,14 @@ $\small\color{#e8dc80}{\textsf{there are very few kins if any at all that i enjo
 
 
 
+<img width="400" height="297" alt="tumblr_3775af3ca8d45495691d824c5192e439_e98927ea_400" src="https://github.com/user-attachments/assets/c3840c5e-a60f-4d30-915a-c70cbb361de8" />
 
-<img width="400" height="178" alt="tumblr_6ab90f93029c0acbed0cfc731513b51b_6ff605fb_400" src="https://github.com/user-attachments/assets/dbbc499b-5098-4e0b-a2e1-6a090f78532f" />
+
+
+
+
+
+
 
 
 
