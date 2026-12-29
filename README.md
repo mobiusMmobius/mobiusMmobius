@@ -68,12 +68,14 @@ $\small\color{#e8dc80}{\textsf{there are very few kins if any at all that i enjo
 
 
 
-<img width="400" height="297" alt="tumblr_3775af3ca8d45495691d824c5192e439_e98927ea_400" src="https://github.com/user-attachments/assets/c3840c5e-a60f-4d30-915a-c70cbb361de8" />
+<img width="400" height="225" alt="tumblr_8f641b494662b13ee59c8c4981081fb6_6b36e3e4_400" src="https://github.com/user-attachments/assets/4b4d0af0-c4dc-4666-9772-8bb36338ac95" />
 
 
 
+$\small\color{#e8dc80}{\textsf{I am REALLY fixated and protective of owen wilson, I love him so fucking much man}}$
 
 
+$\small\color{#e8dc80}{\textsf{because of that, I encourage doubles of any of his characters really, not to interact.}}$
 
 
 
