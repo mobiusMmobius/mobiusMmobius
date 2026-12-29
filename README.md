@@ -75,7 +75,7 @@ $\small\color{#e8dc80}{\textsf{there are very few kins if any at all that i enjo
 $\small\color{#e8dc80}{\textsf{I am REALLY fixated and protective of owen wilson, I love him so fucking much man}}$
 
 
-$\small\color{#e8dc80}{\textsf{because of that, I encourage doubles of any of his characters really, not to interact.}}$
+$\small\color{#e8dc80}{\textsf{because of that, I encourage doubles of any of his characters really, not to interact either.}}$
 
 
 
