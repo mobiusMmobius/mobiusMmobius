@@ -82,6 +82,20 @@ $\small\color{#e8dc80}{\textsf{because of that, I encourage doubles of any of hi
 
 
 
+
+<img width="935" height="107" alt="tumblr_053d7bedb18a80e182c735b4025e8cc6_bad59e75_1280" src="https://github.com/user-attachments/assets/5613bcc2-4739-42c9-95e0-cf2ec1b99b66" />
+
+
+
+
+
+
+
+
+
+
+
+
 [Guns.lol](https://guns.lol/fourthdoctor/)          ᶻ 𝗓 𐰁 .ᐟ          [strawpage](https://fourthdoctor.straw.page/) 
 
 
