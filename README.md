@@ -52,11 +52,21 @@ $\small\color{#e8dc80}{\textsf{c+h is very welcome, feel free 2 do so}}$
 
 
 
-$\small\color{#e8dc80}{\textsf{fictkin and whatevs go look @ strwpg and pronouns.cc}}$
+$\small\color{#e8dc80}{\textsf{heavy mobius fictkin, and kin of others too ofc}}$
 
 $\small\color{#e8dc80}{\textsf{doubles heavily dni very uncomfortable with them sorryz}}$
 
-$\small\color{#e8dc80}{\textsf{will update in the future maybe}}$
+$\small\color{#e8dc80}{\textsf{there are very few kins if any at all that i enjoy doubles of.}}$
+
+
+
+<img width="400" height="67" alt="tumblr_dd6d2a5f99486c8483ff912607387654_c9895083_400" src="https://github.com/user-attachments/assets/be79f618-9ab3-4644-be6f-345acad137d3" />
+
+
+
+
+<img width="400" height="178" alt="tumblr_6ab90f93029c0acbed0cfc731513b51b_6ff605fb_400" src="https://github.com/user-attachments/assets/dbbc499b-5098-4e0b-a2e1-6a090f78532f" />
+
 
 
 
