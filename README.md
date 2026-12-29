@@ -90,7 +90,7 @@ $\small\color{#e8dc80}{\textsf{because of that, I encourage doubles of any of hi
 
 
 
-<img width="250" height="17" alt="tumblr_d15f29182b0f07b83f2e596fd7039371_a6ad4a1c_250" src="https://github.com/user-attachments/assets/620c51d0-57ca-4f43-accb-bf58d74536f2" />
+<img width="750" height="517" alt="tumblr_d15f29182b0f07b83f2e596fd7039371_a6ad4a1c_250" src="https://github.com/user-attachments/assets/620c51d0-57ca-4f43-accb-bf58d74536f2" />
 
 
 
