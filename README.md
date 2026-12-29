@@ -36,7 +36,20 @@ $\small\color{#e8dc80}{\textsf{hellooo}}$
 
 $\small\color{#e8dc80}{\textsf{my name is will, tom, the doctor or mobius}}$
 
-$\small\color{#e8dc80}{\textsf{c+h is very welcome, when not i move away}}$
+$\small\color{#e8dc80}{\textsf{c+h is very welcome, feel free 2 do so}}$
+
+
+
+
+
+<img width="935" height="107" alt="tumblr_289ed51b2e82e0c1310560694b5f1582_a0524f53_1280" src="https://github.com/user-attachments/assets/8f9e79fb-8cc2-4c7c-b44a-1321bfe9f693" />
+
+
+
+
+
+
+
 
 $\small\color{#e8dc80}{\textsf{fictkin and whatevs go look @ strwpg and pronouns.cc}}$
 
