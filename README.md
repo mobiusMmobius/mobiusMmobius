@@ -8,7 +8,6 @@
 
 
 
-
 <img width="140" src="https://komarev.com/ghpvc/?username=mobiusMmobius&color=f5ea53" alt="notices"> 
 
 
@@ -16,8 +15,9 @@
 
 
 
-<img width="1280" height="102" alt="tumblr_0356a5f5cfcf9af6f1ac3977ce86e7cf_f28dada4_1280" src="https://github.com/user-attachments/assets/96767f8f-a539-4626-8113-ef34e6690a25" />
 
+
+<img width="1280" height="102" alt="tumblr_0356a5f5cfcf9af6f1ac3977ce86e7cf_f28dada4_1280" src="https://github.com/user-attachments/assets/96767f8f-a539-4626-8113-ef34e6690a25" />
 
 
 
@@ -42,12 +42,16 @@ $\small\color{#e8dc80}{\textsf{c+h is very welcome, feel free 2 do so}}$
 
 
 
+
+
 <img width="935" height="107" alt="tumblr_c2551c6cc218c9f2d0d68b267eef42be_b7e8d794_1280" src="https://github.com/user-attachments/assets/aac9d0ae-428b-4506-83e4-edf7de57074a" />
 
 
 
 
 <img width="400" height="178" alt="tumblr_6ab90f93029c0acbed0cfc731513b51b_6ff605fb_400" src="https://github.com/user-attachments/assets/dbbc499b-5098-4e0b-a2e1-6a090f78532f" />
+
+
 
 
 
@@ -62,8 +66,8 @@ $\small\color{#e8dc80}{\textsf{there are very few kins if any at all that i enjo
 
 
 
-<img width="935" height="107" alt="tumblr_291580cf73d2b7f6e5e07ed35839a064_a83278e9_1280" src="https://github.com/user-attachments/assets/15e18981-763f-4b21-bb0b-a12465f866c1" />
 
+<img width="935" height="107" alt="tumblr_291580cf73d2b7f6e5e07ed35839a064_a83278e9_1280" src="https://github.com/user-attachments/assets/15e18981-763f-4b21-bb0b-a12465f866c1" />
 
 
 
@@ -72,13 +76,12 @@ $\small\color{#e8dc80}{\textsf{there are very few kins if any at all that i enjo
 
 
 
-$\small\color{#e8dc80}{\textsf{I am REALLY fixated and protective of owen wilson, I love him so fucking much man}}$
+
+
+$\small\color{#e8dc80}{\textsf{I am REALLY fixated, and protective in a way? of owen wilson, I just love him so fucking much man.}}$
 
 
 $\small\color{#e8dc80}{\textsf{because of that, I encourage doubles of any of his characters really, not to interact either.}}$
-
-
-
 
 
 
@@ -88,12 +91,16 @@ $\small\color{#e8dc80}{\textsf{because of that, I encourage doubles of any of hi
 
 
 
-
-
-
-
 <img width="400" height="233" alt="tumblr_d499fe645696914dda1ed5158794efc9_e37ea972_400" src="https://github.com/user-attachments/assets/1a4d21fe-cba7-49b6-9cf1-61c150a3f440" />
 
+
+
+
+
+$\small\color{#e8dc80}{\textsf{I don't really talk much in total, unless i like know you.}}$
+
+
+$\small\color{#e8dc80}{\textsf{I'll definately listen if you need it though, just won't be great at responding.}}$
 
 
 $\small\color{#e8dc80}{\textsf{not done with this yet i need to put more info >.<}}$
@@ -101,6 +108,7 @@ $\small\color{#e8dc80}{\textsf{not done with this yet i need to put more info >.
 
 
 [Guns.lol](https://guns.lol/fourthdoctor/)          ᶻ 𝗓 𐰁 .ᐟ          [strawpage](https://fourthdoctor.straw.page/) 
+
 
 
 
@@ -136,8 +144,9 @@ $\small\color{#e8dc80}{\textsf{doomsday pmo, secret wars better be good.}}$
 
 
 
-<img width="336" height="319" alt="78023c531aa0cf31205bf08a2b29b6c8" src="https://github.com/user-attachments/assets/1b90fe57-98be-42a6-bbcf-25e5167920dd" />
 
+
+<img width="336" height="319" alt="78023c531aa0cf31205bf08a2b29b6c8" src="https://github.com/user-attachments/assets/1b90fe57-98be-42a6-bbcf-25e5167920dd" />
 
 
 
