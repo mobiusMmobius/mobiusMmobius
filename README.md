@@ -133,7 +133,10 @@ $\small\color{#e8dc80}{\textsf{doomsday pmo, secret wars better be good.}}$
 
 
 
-<img width="736" height="736" alt="f6c0b08426c996e4ce58f333a401ebc1" src="https://github.com/user-attachments/assets/93875754-e57f-4219-b802-ea9a98b480f9" />
+
+
+
+<img width="736" height="719" alt="78023c531aa0cf31205bf08a2b29b6c8" src="https://github.com/user-attachments/assets/1b90fe57-98be-42a6-bbcf-25e5167920dd" />
 
 
 
