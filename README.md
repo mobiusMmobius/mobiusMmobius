@@ -128,4 +128,17 @@ $\small\color{#e8dc80}{\textsf{not done with this yet i need to put more info >.
 
 
 
+$\small\color{#e8dc80}{\textsf{doomsday pmo, secret wars better be good.}}$
+
+
+
+
+<img width="736" height="736" alt="f6c0b08426c996e4ce58f333a401ebc1" src="https://github.com/user-attachments/assets/93875754-e57f-4219-b802-ea9a98b480f9" />
+
+
+
+
+
+
+
 </div>
