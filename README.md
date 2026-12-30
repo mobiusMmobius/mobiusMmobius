@@ -96,7 +96,7 @@ $\small\color{#e8dc80}{\textsf{because of that, I encourage doubles of any of hi
 
 
 
-$\small\color{#e8dc80}{\textsf{not done with this yet i need to put more info >_<}}$
+$\small\color{#e8dc80}{\textsf{not done with this yet i need to put more info >.<}}$
 
 
 
